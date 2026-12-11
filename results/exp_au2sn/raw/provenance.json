@@ -1,0 +1,32 @@
+{
+  "dataset_doi": "10.17877/TUDODATA-2026-3D1ERC",
+  "paper_doi": "10.1038/s41598-025-91733-2",
+  "license": "CC-BY-4.0",
+  "files": {
+    "expdata_Sn4d.a2d": {
+      "datafile_id": 121046,
+      "url": "https://data.tu-dortmund.de/api/access/datafile/121046",
+      "size_bytes": 151764,
+      "sha256": "dbe0a884c4d2de9bfa40d72e9cf2e12f612b615abcb607feba6095f67c2aa913"
+    },
+    "sn_s.a2d": {
+      "datafile_id": 121041,
+      "url": "https://data.tu-dortmund.de/api/access/datafile/121041",
+      "size_bytes": 151313,
+      "sha256": "9ee463447089096d31f0b12c0d42976dfd88b864464af027bdde6cdce5597ce8"
+    },
+    "Sn4d_best.zip": {
+      "datafile_id": 121090,
+      "url": "https://data.tu-dortmund.de/api/access/datafile/121090",
+      "size_bytes": 9768881,
+      "sha256": "6f866b01d7c27b183d7cc6cbeb6f5469cf575c51aed8e7de36759955af672535"
+    },
+    "Readme.txt": {
+      "datafile_id": 120959,
+      "url": "https://data.tu-dortmund.de/api/access/datafile/120959",
+      "size_bytes": 4680,
+      "sha256": "9204afc1b1ae0c98616f7cb7cee87b4364ac95da1e0740c0b98667e5fa252f4d"
+    }
+  },
+  "extracted_ms": "best/0059.ms"
+}

@@ -1,0 +1,15 @@
+Device 0: NVIDIA RTX A500 Laptop GPU
+Compute capability: 8.6
+SM count: 16
+Warp size: 32
+Max threads per block: 1024
+Max threads per SM: 1536
+Regs per block: 65536, per SM: 65536
+Shared mem per block: 49152 B (48.0 KiB)
+Shared mem per SM: 102400 B (100.0 KiB)
+L2 cache size: 1048576 B (1.00 MiB)
+Global memory: 3772.75 MiB
+Memory bus width: 64 bits, mem clock: 7001.0 MHz, SM clock: 1507.0 MHz
+Measured D2D bandwidth (read+write 128 MiB): 103.17 GB/s
+Measured FP32 FMA throughput: 3485.1 GFLOPS
+Measured FP64 FMA throughput: 96.4 GFLOPS (FP32/FP64 ratio: 36.1x)

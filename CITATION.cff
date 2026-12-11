@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark dataset, please cite it using the metadata below."
+type: software
+title: "MsSpec GPU Matrix-Free Restarted GMRES (msspec-gpu-gmres): Real-Space Multiple-Scattering Photoelectron Diffraction Beyond Memory and Perturbative Convergence Limits"
+authors:
+  - family-names: Benaissa
+    given-names: Mohammed
+    affiliation: "Université de Rennes, CNRS, IPR (Institut de Physique de Rennes), UMR 6251, F-35000 Rennes, France"
+    email: med.benaissa.dz@gmail.com
+repository-code: "https://github.com/medmo13/msspec-gpu-gmres"
+license: GPL-3.0-or-later
+version: v1.0.0
+date-released: "2026-12-11"

@@ -1,0 +1,14 @@
+{
+  "citation": "Liang, X., Lubin, C., Mathieu, C., & Barrett, N. (2018). Processing and analysis of X-ray photoelectron diffraction data using IGOR Pro. J. Appl. Cryst. 51(3), 935-942. DOI: 10.1107/S1600576718004314",
+  "source_url": "https://raw.githubusercontent.com/LiangXihui/XPD/master/",
+  "files": {
+    "Data_Sample_2_Core_Levels.csv": {
+      "bytes": 3547047,
+      "sha256": "dd5c65e6055b8a9d6eff3c33c1892c412c687abcf986c96c10078abd2ef9c140"
+    },
+    "Dispersion_Factors_Argus.txt": {
+      "bytes": 1458,
+      "sha256": "10fb9042054aa8efd815ad7be8113c91a354ca27df90ae43650cdc2c8c282cad"
+    }
+  }
+}

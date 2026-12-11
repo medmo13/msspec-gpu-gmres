@@ -1,0 +1,32 @@
+{
+  "geometry": {
+    "C3_cu111_r95": {
+      "natoms": 188,
+      "r_min_a": 2.5562,
+      "r_nn_p1_a": 2.5562,
+      "r_nn_median_a": 2.5562,
+      "n_pairs_lt_2p35a": 0,
+      "n_pairs_lt_2p45a": 0
+    },
+    "S4_cu111_rattled": {
+      "natoms": 188,
+      "r_min_a": 2.2105,
+      "r_nn_p1_a": 2.2154,
+      "r_nn_median_a": 2.403,
+      "n_pairs_lt_2p35a": 21,
+      "n_pairs_lt_2p45a": 127
+    }
+  },
+  "free_propagator_hankel_ratio_2p21_vs_2p56": {
+    "l0": 1.187,
+    "l2": 1.189,
+    "l5": 1.199,
+    "l8": 1.224,
+    "l10": 1.259
+  },
+  "cpu_tree_rc": 99,
+  "cpu_tree_lines": [
+    " MSSPEC_SOLVER_STATUS je,tree_info,status=           1        -171 none_available",
+    "STOP 99"
+  ]
+}

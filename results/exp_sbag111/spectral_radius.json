@@ -1,0 +1,51 @@
+{
+  "hv80_bare_rigid": {
+    "tag": "hv80_bare_rigid",
+    "na": 314,
+    "n": 20096,
+    "m": 80,
+    "rho": 2.589747426311495
+  },
+  "hv80_poly2_rigid": {
+    "tag": "hv80_poly2_rigid",
+    "na": 314,
+    "n": 20096,
+    "m": 80,
+    "rho": 4.424960538909362
+  },
+  "hv80_core8_rigid": {
+    "tag": "hv80_core8_rigid",
+    "na": 314,
+    "n": 20096,
+    "m": 80,
+    "rho": 1.8348689108239447
+  },
+  "hv80_bare_avgtl": {
+    "tag": "hv80_bare_avgtl",
+    "na": 314,
+    "n": 20096,
+    "m": 80,
+    "rho": 1.8561590647222166
+  },
+  "hv90_bare_rigid": {
+    "tag": "hv90_bare_rigid",
+    "na": 314,
+    "n": 24448,
+    "m": 80,
+    "rho": 1.9620169969818666
+  },
+  "hv90_poly2_rigid": {
+    "tag": "hv90_poly2_rigid",
+    "na": 314,
+    "n": 24448,
+    "m": 80,
+    "rho": 1.4164404761004579
+  },
+  "hv90_core8_rigid": {
+    "tag": "hv90_core8_rigid",
+    "na": 314,
+    "n": 24448,
+    "m": 80,
+    "rho": 1.8349290410898658
+  }
+}

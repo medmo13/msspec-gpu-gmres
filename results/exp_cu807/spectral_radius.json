@@ -1,0 +1,24 @@
+{
+  "gpu_arnoldi_unprecond": {
+    "status": "ok",
+    "wall_s": 44.08744959199976,
+    "m_done": 80,
+    "rho": 1.1070037776861406,
+    "rho_prev_m": 60,
+    "rho_prev": 1.1070883460247285,
+    "delta_rho": 8.456833858794255e-05
+  },
+  "gpu_arnoldi_poly2": {
+    "status": "ok",
+    "wall_s": 44.6255428029981,
+    "m_done": 80,
+    "rho": 0.8037012166044487,
+    "rho_prev_m": 60,
+    "rho_prev": 0.8037011135257002,
+    "delta_rho": 1.030787485367668e-07
+  },
+  "msspec_eig_power": {
+    "status": "timeout",
+    "wall_s": 180.12392564200127
+  }
+}

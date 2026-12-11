@@ -1,0 +1,53 @@
+# Scratch, caches, and virtual environments
+.work/
+_venv/
+.venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled CUDA / Fortran / C / Python build artifacts
+**/build/
+**/build_meson/
+**/bbdir/
+*.so
+*.so.*
+*.o
+*.a
+*.mod
+*.egg-info/
+.eggs/
+
+# External third-party literature PDFs
+papers/
+new papers/
+
+# Raw MsSpec per-run working directories
+results/**/runs/
+results/**/runs_extra/
+results/**/_warmup/
+results/**/_cache_prime/
+results/m2/A_kernel_ladder/
+results/m2/B_precond_showdown/
+results/m2/C_subspace_graph_ws/
+results/m3/M3_*/
+results/pilot/C*_*/
+
+# LaTeX build intermediates and page-preview dumps
+*.aux
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.spl
+*.synctex.gz
+*.toc
+.build_*.out
+manuscript/pages/
+
+# Local manuscript drafts, journal submission packages, and internal notes
+manuscript/
+submission_prb/
+submission_commat/
+RESEARCH_PLAN.md

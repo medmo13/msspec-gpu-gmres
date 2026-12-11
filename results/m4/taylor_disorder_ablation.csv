@@ -1,0 +1,7 @@
+config,precond,dedup_tol,status,n_r,n_th,gpu_setup_s,gpu_solve_s,iters,vram_mb,eps_2_pct,eps_inf_pct,R_pendry
+core8_exact_1e8,block_3d,1e-8,ok,17577,35111,1.9962,0.5656,15,742.1,0.0388,0.1052,1.972e-08
+core8_taylor_0p02,block_3d,0.02,ok,370,73,0.2927,0.7515,15,898.1,0.2691,0.7351,6.937e-06
+core8_taylor_0p05,block_3d,0.05,ok,155,30,0.1921,0.2947,16,260.9,1.6552,3.9725,3.105e-04
+core8_taylor_0p10,block_3d,0.10,ok,80,16,0.2347,0.7622,18,670.1,6.3965,15.8672,1.814e-03
+tree_gpu_exact_1e8,tree_gpu,1e-8,ok,17577,35111,0.8976,0.8618,17,1098.1,0.0504,0.2075,1.401e-08
+tree_gpu_taylor_0p05,tree_gpu,0.05,ok,155,30,0.1473,1.0299,17,744.1,1.6543,3.9392,3.196e-04

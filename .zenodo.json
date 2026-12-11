@@ -1,0 +1,30 @@
+{
+  "title": "MsSpec GPU Matrix-Free Restarted GMRES (msspec-gpu-gmres): Real-Space Multiple-Scattering Photoelectron Diffraction Beyond Memory and Perturbative Convergence Limits",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Benaissa, Mohammed",
+      "affiliation": "Univ Rennes, CNRS, IPR (Institut de Physique de Rennes), UMR 6251, F-35000 Rennes, France"
+    }
+  ],
+  "license": "GPL-3.0-or-later",
+  "description": "GPU-accelerated matrix-free defect-corrected restarted GMRES solver and reproducible benchmark archive for real-space multiple-scattering photoelectron diffraction (PED, XPD, and LEPD) in MsSpec. Combines rotated z-axis Rehr-Albers pair propagation, singularity-free double-precision Risbo SU(2) Wigner tables, first-order SU(2) Taylor displacement clustering for disordered crystals and alloys, analytical optical and curved-wave Born angular-momentum pruning inside an unpruned outer residual loop, and GPU spanning-tree, nearest-neighbor polynomial, and coupled eight-atom core block-Jacobi preconditioners. Includes CUDA, Fortran, and Python solver sources, end-to-end verification tests, and benchmark datasets across 17 structural regimes and experimental validations on Sb/Ag(111), Au2Sn/Au(111), Ag(001), and Cu(111).",
+  "keywords": [
+    "photoelectron diffraction",
+    "multiple scattering",
+    "GMRES",
+    "GPU acceleration",
+    "CUDA",
+    "Rehr-Albers representation",
+    "surface crystallography",
+    "MsSpec",
+    "Fortran"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/medmo13/msspec-gpu-gmres",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "parameter_groups": {
+    "calculation_parameters": {
+      "RA_cutoff": 1,
+      "RA_cutoff_damping": 0,
+      "cutoff_factor": 0.01,
+      "debye_temperature": 420.0,
+      "distance": 10.0,
+      "integrals": "all",
+      "linear_solver_axial_translation": true,
+      "linear_solver_diagnostics": false,
+      "linear_solver_fixed_steps": -1,
+      "linear_solver_iterate_dump": false,
+      "linear_solver_max_iterations": 67,
+      "linear_solver_restart": 6,
+      "linear_solver_threads": 0,
+      "linear_solver_tolerance": 0.01,
+      "linear_solver_verify": false,
+      "mean_free_path": "SeahDench",
+      "off_cone_events": 1,
+      "path_filtering": null,
+      "renormalization_mode": null,
+      "renormalization_omega": "(1+0j)",
+      "scattering_order": 3,
+      "scattering_order_cutoff": 2,
+      "spin_flip": false,
+      "temperature": 293.0,
+      "use_debye_model": false,
+      "vibration_scaling": 1.2,
+      "vibrational_damping": "debye_waller"
+    },
+    "muffintin_parameters": {
+      "charge_relaxation": true,
+      "hydrogen_radius": 0.9,
+      "interstitial_potential": 0.0,
+      "ionicity": "{}",
+      "radius_overlapping": 0.0,
+      "relativistic_mode": "non_relativistic"
+    },
+    "source_parameters": {
+      "energy": 1253.6,
+      "phi": 0.0,
+      "theta": -55.0
+    },
+    "tmatrix_parameters": {
+      "exchange_correlation": "hedin_lundqvist_complex",
+      "imaginery_part": 0.0,
+      "lmax_mode": "true_ke",
+      "lmaxt": 19,
+      "max_tl": null,
+      "potential": "muffin_tin",
+      "tl_threshold": null
+    },
+    "spectroscopy_parameters": {
+      "final_state": 2,
+      "level": "1s",
+      "spin_orbit": null
+    },
+    "detector_parameters": {
+      "angular_acceptance": 0.0,
+      "average_sampling": null,
+      "rotate": false
+    }
+  },
+  "nlmax_C3": 10,
+  "active_cluster_dims": {
+    "C1_cu111_r45": {
+      "na": 28,
+      "n": 3411,
+      "lmax": 11,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.5562
+    },
+    "C2_cu111_r75": {
+      "na": 86,
+      "n": 10682,
+      "lmax_json": null,
+      "lmax": 10,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.5562
+    },
+    "C3_cu111_r95": {
+      "na": 188,
+      "n": 22748,
+      "lmax": 10,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.5562
+    },
+    "S4_cu111_rattled": {
+      "na": 188,
+      "n": 21131,
+      "lmax_json": null,
+      "lmax": 10,
+      "absorber_depth_z_a": 0.1936,
+      "r_nn_a": 2.4351
+    },
+    "C5_w110_r65": {
+      "na": 42,
+      "n": 4200,
+      "lmax_json": null,
+      "lmax": 9,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.741
+    },
+    "C6_cu111_r120": {
+      "na": 356,
+      "n": 43076,
+      "lmax": 10,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.5562
+    },
+    "C7_cu111_r140": {
+      "na": 534,
+      "n": 64614,
+      "lmax": 10,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.5562
+    },
+    "C8_cu111_r165": {
+      "na": 852,
+      "n": 103092,
+      "lmax": 10,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.5562
+    },
+    "S1_w110_e6_r80": {
+      "na": 82,
+      "n": 2050,
+      "lmax": 4,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.741
+    },
+    "S2_ir111_e26_r90": {
+      "na": 119,
+      "n": 5675,
+      "lmax": 6,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.7146
+    },
+    "S3_rh111_e27_r90": {
+      "na": 131,
+      "n": 6315,
+      "lmax": 6,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.6891
+    },
+    "H3_cu111_e500_r60": {
+      "na": 49,
+      "n": 15526,
+      "lmax": 17,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.5562
+    },
+    "H1_cu111_e300_r95": {
+      "na": 188,
+      "n": 38994,
+      "lmax": 14,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.5562
+    },
+    "H2_cu111_e500_r95": {
+      "na": 188,
+      "n": 59617,
+      "lmax": 17,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.5562
+    },
+    "M1_mgo001_r95": {
+      "na": 229,
+      "n": 21132,
+      "lmax": 10,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.106
+    },
+    "M2_gaas110_r95": {
+      "na": 91,
+      "n": 10759,
+      "lmax": 10,
+      "absorber_depth_z_a": 0.0,
+      "r_nn_a": 2.4478
+    },
+    "M3_srtio3_001_r90": {
+      "na": 210,
+      "n": 21486,
+      "lmax": 13,
+      "absorber_depth_z_a": 1.9525,
+      "r_nn_a": 1.9525
+    }
+  }
+}

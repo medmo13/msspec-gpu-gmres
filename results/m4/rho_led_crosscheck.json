@@ -1,0 +1,8 @@
+{
+  "case": "C1_cu111_r45",
+  "lmax_imposed": 10,
+  "rho_gpu_arnoldi_phd_lmax10": 0.8996875736230764,
+  "rho_eig_ref_led_lmax10": 0.893697,
+  "rel_diff": 0.0067031372188520524,
+  "status": "ok"
+}

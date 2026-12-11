@@ -1,0 +1,38 @@
+{
+  "cpu_model": "13th Gen Intel(R) Core(TM) i7-13700H",
+  "cpu_logical_threads": "20",
+  "openblas_default_threads": 20,
+  "openblas_num_procs": 20,
+  "ram_total": "30Gi",
+  "kernel": "7.0.0-44-generic",
+  "os": "Ubuntu 26.04.1 LTS",
+  "gpu_nvidia_smi": "NVIDIA RTX A500 Laptop GPU, 4096 MiB, 595.112.07",
+  "device_probe_txt": "Device 0: NVIDIA RTX A500 Laptop GPU\nCompute capability: 8.6\nSM count: 16\nWarp size: 32\nMax threads per block: 1024\nMax threads per SM: 1536\nRegs per block: 65536, per SM: 65536\nShared mem per block: 49152 B (48.0 KiB)\nShared mem per SM: 102400 B (100.0 KiB)\nL2 cache size: 1048576 B (1.00 MiB)\nGlobal memory: 3772.75 MiB\nMemory bus width: 64 bits, mem clock: 7001.0 MHz, SM clock: 1507.0 MHz\nMeasured D2D bandwidth (read+write 128 MiB): 103.17 GB/s\nMeasured FP32 FMA throughput: 3485.1 GFLOPS\nMeasured FP64 FMA throughput: 96.4 GFLOPS (FP32/FP64 ratio: 36.1x)",
+  "gfortran": "GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "nvcc": "Cuda compilation tools, release 12.4, V12.4.131\nBuild cuda_12.4.r12.4/compiler.34097967_0",
+  "fflags_global": "-O2 -ffast-math",
+  "fflags_axb_mat_ms_la": "-O2 -ffast-math -fno-finite-math-only -fopenmp",
+  "nvcc_flags": "-arch=sm_86 -O3 -Xcompiler=-fPIC",
+  "axb_mat_ms_la_gomp_symbols": [
+    "U GOMP_barrier",
+    "                 U GOMP_parallel"
+  ],
+  "ldd_mi": [
+    "liblapack.so.3 => /usr/lib/x86_64-linux-gnu/liblapack.so.3 (0x0000774975800000)",
+    "\tlibopenblas.so.0 => /usr/lib/x86_64-linux-gnu/libopenblas.so.0 (0x0000774972b20000)"
+  ],
+  "ldd_gm": [
+    "liblapack.so.3 => /usr/lib/x86_64-linux-gnu/liblapack.so.3 (0x000079de44a00000)",
+    "\tlibgomp.so.1 => /usr/lib/x86_64-linux-gnu/libgomp.so.1 (0x000079de45557000)",
+    "\tlibcudart.so.12 => /usr/lib/x86_64-linux-gnu/libcudart.so.12 (0x000079de44600000)",
+    "\tlibcublas.so.12 => /usr/lib/x86_64-linux-gnu/libcublas.so.12 (0x000079de3da00000)",
+    "\tlibcusolver.so.11 => /usr/lib/x86_64-linux-gnu/libcusolver.so.11 (0x000079de36400000)",
+    "\tlibopenblas.so.0 => /usr/lib/x86_64-linux-gnu/libopenblas.so.0 (0x000079de33720000)",
+    "\tlibcublasLt.so.12 => /usr/lib/x86_64-linux-gnu/libcublasLt.so.12 (0x000079de15600000)"
+  ],
+  "python": "3.14.4",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "ase": "3.29.0",
+  "matplotlib": "3.11.2"
+}

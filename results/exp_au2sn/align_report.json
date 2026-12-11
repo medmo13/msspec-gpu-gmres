@@ -1,0 +1,167 @@
+[
+  {
+    "config": "linqoz_m55_auto",
+    "sigma_ang": 0.0,
+    "exp_Ra": 0.4237,
+    "exp_r": 0.5947,
+    "edac_Ra": 0.3803,
+    "edac_r": 0.6222,
+    "shift": 133,
+    "flip": false,
+    "mirror_col": 1
+  },
+  {
+    "config": "linqoz_m55_auto",
+    "sigma_ang": 1.5,
+    "exp_Ra": 0.3924,
+    "exp_r": 0.616,
+    "edac_Ra": 0.355,
+    "edac_r": 0.645,
+    "shift": 133,
+    "flip": false,
+    "mirror_col": 1
+  },
+  {
+    "config": "linqoz_m55_auto",
+    "sigma_ang": 2.5,
+    "exp_Ra": 0.3676,
+    "exp_r": 0.6342,
+    "edac_Ra": 0.3398,
+    "edac_r": 0.6649,
+    "shift": 133,
+    "flip": false,
+    "mirror_col": 1
+  },
+  {
+    "config": "linqoz_p55_auto",
+    "sigma_ang": 0.0,
+    "exp_Ra": 0.4043,
+    "exp_r": 0.6189,
+    "edac_Ra": 0.3464,
+    "edac_r": 0.658,
+    "shift": 66,
+    "flip": false,
+    "mirror_col": 68
+  },
+  {
+    "config": "linqoz_p55_auto",
+    "sigma_ang": 1.5,
+    "exp_Ra": 0.3695,
+    "exp_r": 0.6409,
+    "edac_Ra": 0.3179,
+    "edac_r": 0.6822,
+    "shift": 66,
+    "flip": false,
+    "mirror_col": 68
+  },
+  {
+    "config": "linqoz_p55_auto",
+    "sigma_ang": 2.5,
+    "exp_Ra": 0.3445,
+    "exp_r": 0.6574,
+    "edac_Ra": 0.3037,
+    "edac_r": 0.701,
+    "shift": 66,
+    "flip": false,
+    "mirror_col": 68
+  },
+  {
+    "config": "linxoy_m55_auto",
+    "sigma_ang": 0.0,
+    "exp_Ra": 0.7423,
+    "exp_r": 0.3141,
+    "edac_Ra": 0.7106,
+    "edac_r": 0.3251,
+    "shift": 33,
+    "flip": false,
+    "mirror_col": 1
+  },
+  {
+    "config": "linxoy_m55_auto",
+    "sigma_ang": 1.5,
+    "exp_Ra": 0.7048,
+    "exp_r": 0.3354,
+    "edac_Ra": 0.6749,
+    "edac_r": 0.346,
+    "shift": 33,
+    "flip": false,
+    "mirror_col": 1
+  },
+  {
+    "config": "linxoy_m55_auto",
+    "sigma_ang": 2.5,
+    "exp_Ra": 0.6618,
+    "exp_r": 0.3582,
+    "edac_Ra": 0.6367,
+    "edac_r": 0.3693,
+    "shift": 133,
+    "flip": false,
+    "mirror_col": 1
+  },
+  {
+    "config": "unpol_m55_auto",
+    "sigma_ang": 0.0,
+    "exp_Ra": 0.4439,
+    "exp_r": 0.5718,
+    "edac_Ra": 0.4045,
+    "edac_r": 0.5971,
+    "shift": 133,
+    "flip": false,
+    "mirror_col": 1
+  },
+  {
+    "config": "unpol_m55_auto",
+    "sigma_ang": 1.5,
+    "exp_Ra": 0.4158,
+    "exp_r": 0.5909,
+    "edac_Ra": 0.3831,
+    "edac_r": 0.617,
+    "shift": 166,
+    "flip": false,
+    "mirror_col": 1
+  },
+  {
+    "config": "unpol_m55_auto",
+    "sigma_ang": 2.5,
+    "exp_Ra": 0.3943,
+    "exp_r": 0.607,
+    "edac_Ra": 0.3717,
+    "edac_r": 0.6343,
+    "shift": 133,
+    "flip": false,
+    "mirror_col": 1
+  },
+  {
+    "config": "linqoz_m55_l8",
+    "sigma_ang": 0.0,
+    "exp_Ra": 0.4286,
+    "exp_r": 0.5984,
+    "edac_Ra": 0.3777,
+    "edac_r": 0.6288,
+    "shift": 166,
+    "flip": false,
+    "mirror_col": 1
+  },
+  {
+    "config": "linqoz_m55_l8",
+    "sigma_ang": 1.5,
+    "exp_Ra": 0.3958,
+    "exp_r": 0.6191,
+    "edac_Ra": 0.35,
+    "edac_r": 0.6511,
+    "shift": 133,
+    "flip": false,
+    "mirror_col": 1
+  },
+  {
+    "config": "linqoz_m55_l8",
+    "sigma_ang": 2.5,
+    "exp_Ra": 0.3682,
+    "exp_r": 0.6363,
+    "edac_Ra": 0.3313,
+    "edac_r": 0.6697,
+    "shift": 133,
+    "flip": false,
+    "mirror_col": 1
+  }
+]
