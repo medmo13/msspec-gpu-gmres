@@ -1,5 +1,7 @@
 # MsSpec GPU Matrix-Free Restarted GMRES (`msspec-gpu-gmres`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089438.svg)](https://doi.org/10.5281/zenodo.25089438)
+
 GPU-accelerated, matrix-free defect-corrected restarted GMRES formulation for real-space multiple-scattering photoelectron diffraction (PED, XPD, and LEPD) inside `MsSpec`.
 
 This formulation solves the real-space Lippmann--Schwinger system $(\mathbf{I} - \mathbf{G}_0\mathbf{T})\mathbf{X} = \mathbf{B}$ without storing the $16N^2$ dense matrix, combining:
@@ -9,7 +11,8 @@ This formulation solves the real-space Lippmann--Schwinger system $(\mathbf{I} -
 - Analytical optical and curved-wave Born angular-momentum pruning inside an unpruned outer residual loop;
 - GPU spanning-tree, nearest-neighbor polynomial, and coupled eight-atom core block-Jacobi preconditioners to stabilize strongly backscattering regimes where perturbative expansions diverge ($\rho(\mathbf{K}) \ge 1$).
 
-Repository: https://github.com/medmo13/msspec-gpu-gmres
+Repository: https://github.com/medmo13/msspec-gpu-gmres  
+Zenodo Archive (v1.0.0): https://doi.org/10.5281/zenodo.25089438 (all versions: https://doi.org/10.5281/zenodo.25089437)
 
 ## Repository Layout
 

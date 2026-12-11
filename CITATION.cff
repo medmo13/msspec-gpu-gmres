@@ -8,6 +8,8 @@ authors:
     affiliation: "Université de Rennes, CNRS, IPR (Institut de Physique de Rennes), UMR 6251, F-35000 Rennes, France"
     email: med.benaissa.dz@gmail.com
 repository-code: "https://github.com/medmo13/msspec-gpu-gmres"
+url: "https://doi.org/10.5281/zenodo.25089438"
+doi: "10.5281/zenodo.25089438"
 license: GPL-3.0-or-later
 version: v1.0.0
 date-released: "2026-12-11"
